@@ -9,7 +9,7 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
+      includeAssets: ['favicon-48.png', 'apple-touch-icon.png', 'logo-160.webp', 'logo-512.webp', 'og-image.jpg'],
       manifest: {
         name: 'بينّا | Baynna',
         short_name: 'بينّا',

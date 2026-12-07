@@ -20,12 +20,24 @@ export function Background() {
 
 export function Logo({ size = 'md' }: { size?: 'sm' | 'md' | 'lg' }) {
   const { lang } = useI18n()
-  const px = size === 'lg' ? 'h-16 w-16' : size === 'md' ? 'h-10 w-10' : 'h-8 w-8'
+  // Large: the full artwork already carries the name «بينّا», so no text is repeated.
+  if (size === 'lg') {
+    return (
+      <div className="inline-flex flex-col items-center gap-2">
+        <img
+          src="/logo-512.webp" width={144} height={144} alt="بينّا | Baynna"
+          className="h-36 w-36 rounded-[32px] shadow-[0_0_40px_rgba(255,62,165,.35),0_0_80px_rgba(0,220,255,.15)] ring-1 ring-white/10"
+        />
+        <span className="font-display text-[11px] uppercase tracking-[0.35em] text-white/45">Baynna</span>
+      </div>
+    )
+  }
+  const px = size === 'md' ? 'h-10 w-10 rounded-xl' : 'h-8 w-8 rounded-lg'
   return (
     <div className="flex items-center gap-2.5">
-      <img src="/favicon.svg" alt="" className={`${px} drop-shadow-[0_0_18px_rgba(255,62,165,.55)]`} />
+      <img src="/logo-160.webp" width={40} height={40} alt="" className={`${px} shadow-[0_0_18px_rgba(255,62,165,.45)] ring-1 ring-white/10`} />
       <div className="leading-none">
-        <div className={`font-bold ${size === 'lg' ? 'text-4xl' : size === 'md' ? 'text-xl' : 'text-lg'}`}>
+        <div className={`font-bold ${size === 'md' ? 'text-xl' : 'text-lg'}`}>
           <span className="text-gradient">{lang === 'ar' ? 'بينّا' : 'Baynna'}</span>
         </div>
         {size !== 'sm' && (

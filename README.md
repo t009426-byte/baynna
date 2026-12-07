@@ -18,16 +18,28 @@ npm run dev                  # http://localhost:5173
 
 Build / deploy as a static site: `npm run build` → `dist/` (Vercel `vercel.json` and Netlify `_redirects` included for SPA routes like `/r/ABC123`).
 
-## Database (`supabase/migrations` + `supabase/seed.sql`)
+## Database (`supabase/`)
+
+Migration files use the same versions as the project's migration history, so the GitHub integration only ever applies *new* files.
 
 | file | content |
 |---|---|
-| `0001_schema.sql` | tables: profiles, rooms, room_players, answers, score_events, match_results, blocks, reports, join_attempts · RLS |
-| `0002_game_logic.sql` | all game rules as SECURITY DEFINER RPCs |
-| `0003_questions.sql` | first (bilingual) question set — historical, replaced by 0005 |
-| `0004_pin_search_path.sql` | security-advisor fix |
-| `0005_question_bank.sql` | question bank: `questions`, `game_rounds`, `pair_questions`, `admins`, `get_next_question`, `resolve_exhausted`, admin RPCs |
-| `../seed.sql` | **300 Gulf-Arabic questions** — re-runnable (`on conflict (content_key) do nothing`) |
+| `20261207180526_0001_schema.sql` | tables: profiles, rooms, room_players, answers, score_events, match_results, blocks, reports, join_attempts · RLS |
+| `20261207180656_0002_game_logic.sql` | all game rules as SECURITY DEFINER RPCs |
+| `20261207181312_0003a_…` / `…181336_0003b_…` | quiz-answer fix (+ a temporary seeding helper, dropped right away) |
+| `20261207182606_0004_pin_search_path.sql` | security-advisor fix |
+| `20261207184756_0005a_…` → `…184935_0005c_…` | question bank: `questions`, `game_rounds`, `pair_questions`, `admins`, `get_next_question`, `resolve_exhausted`, admin RPCs |
+| `seed.sql` | **300 Gulf-Arabic questions** — re-runnable (`on conflict (content_key) do nothing`) |
+| `config.toml` | CLI / GitHub-integration config (anonymous sign-ins on, seed enabled) |
+
+### Deploying database changes from GitHub
+
+The repo is linked to the Supabase project through the GitHub integration (Project Settings → Integrations → GitHub, working directory `.`, production branch `main`, **Deploy to production** on). To change the database:
+
+1. Add a new file `supabase/migrations/<YYYYMMDDHHMMSS>_<name>.sql` with a timestamp later than the last one (never edit an applied file).
+2. Push / merge to `main` → Supabase applies it to the project.
+
+Only migrations are deployed to production; Auth settings and `seed.sql` are not (load the seed once with the SQL editor or `psql "$DB_URL" -f supabase/seed.sql`).
 
 ## Question bank
 

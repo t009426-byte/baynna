@@ -464,40 +464,33 @@ begin
   select room_id into v_room from rounds where id = p_round;
   if v_room is null then raise exception 'round_not_found'; end if;
   perform _lock_member_room(v_room);
-  v_now := clock_timestamp();                       -- stamped AFTER acquiring the lock
+  v_now := clock_timestamp();
   select * into rd from rounds where id = p_round;
-
   if rd.status <> 'answering' then raise exception 'round_closed'; end if;
   if v_now < rd.starts_at - interval '200 milliseconds' then raise exception 'too_early'; end if;
   if v_now > rd.ends_at + interval '1 second' then raise exception 'time_up'; end if;
   if exists (select 1 from answers where round_id = rd.id and user_id = v_uid) then raise exception 'already_answered'; end if;
   if char_length(v_content) > 280 then raise exception 'too_long'; end if;
-
   select * into q from questions where id = rd.question_id;
   if p_skip then
     v_content := ''; v_problem := 'skipped';
   elsif q.kind = 'action' then
-    v_valid := true;                                -- needs the opponent's confirmation at reveal
-  elsif q.kind = 'quiz' then
-    -- quiz: any non-empty attempt is final and auto-checked (single letters/digits allowed)
-    if v_content = '' then
-      return jsonb_build_object('ok', false, 'error', 'invalid_answer', 'reason', 'empty');
-    end if;
-    v_valid := _quiz_correct(v_content, q.accepted);
-    if not v_valid then v_problem := 'wrong'; end if;
+    v_valid := true;
   else
     v_problem := _answer_problem(v_content);
     if v_problem is not null then
-      -- empty / random → not recorded, player may try again
       return jsonb_build_object('ok', false, 'error', 'invalid_answer', 'reason', v_problem);
     end if;
-    v_valid := true;
+    if q.kind = 'quiz' then
+      v_valid := _quiz_correct(v_content, q.accepted);
+      if not v_valid then v_problem := 'wrong'; end if;
+    else
+      v_valid := true;
+    end if;
   end if;
-
   insert into answers (round_id, room_id, user_id, content, skipped, submitted_at, response_ms, auto_valid, invalid_reason)
   values (rd.id, rd.room_id, v_uid, v_content, p_skip, v_now,
           greatest(0, (extract(epoch from (v_now - rd.starts_at)) * 1000)::int), v_valid, v_problem);
-
   select count(*) into v_count from answers where round_id = rd.id;
   if v_count >= 2 then perform _reveal(rd.id); end if;
   perform _bump(rd.room_id);

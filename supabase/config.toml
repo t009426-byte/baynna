@@ -1,0 +1,32 @@
+# Supabase config for Baynna (بينّا)
+# Used by the Supabase CLI (local dev) and the Supabase GitHub integration.
+# With "Deploy to production" on, pushes to `main` apply NEW files in
+# supabase/migrations to the linked project. Auth / API settings and seed.sql
+# in this file are NOT pushed to production; they apply to local dev and
+# preview branches only.
+
+project_id = "baynna"
+
+[api]
+enabled = true
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+major_version = 17
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+[realtime]
+enabled = true
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = []
+# Players join with only a name + avatar, so the game needs anonymous sign-ins.
+enable_anonymous_sign_ins = true
+enable_signup = true

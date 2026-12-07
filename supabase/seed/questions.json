@@ -1,0 +1,2455 @@
+[
+ {
+  "content": "شنو أكثر أكلة تقدر تاكلها كل يوم وما تمل منها؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "كم ساعة تقريباً تقضي على جوالك باليوم؟ وبصراحة.",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو آخر شي ضحكك من قلب؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين أكثر شخص تكلمه بالواتساب هالأيام؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أول تطبيق تفتحه أول ما تصحى؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أسوأ هدية جتك وسويت نفسك مستانس فيها؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أغبى شي اشتريته أونلاين؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو تقدر تاكل وجبة وحدة بس طول عمرك، شنو بتكون؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي يخليك تعصب بسرعة؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو آخر مسلسل خلصته؟ وكان يستاهل؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "أنت شخص منظم ولا غرفتك تشهد ضدك؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر كلمة تقولها وايد في يومك؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد نسيت اسم أحد وهو يكلمك وكملت السالفة عادي؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين يفوز عندك: الكرك ولا القهوة؟ وليش؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أطول وقت قعدته بدون جوال؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أول شي تسويه لما تكون طفشان؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "أنت من اللي يردون على الرسالة فوراً ولا تخليها يومين؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي تخاف منه بشكل مضحك؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو آخر صورة صورتها بجوالك؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو أحد فتح يوتيوب عندك، شنو بيلقى في المقترحات؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "تغني في السيارة بصوت عالي لما تكون بروحك؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الأكلة اللي الكل يحبها وأنت ما تطيقها؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو عادة غريبة عندك محد يدري عنها؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "كم منبه تحط عشان تصحى الصبح؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي تصرف عليه فلوسك؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أول شي تسويه لما توصل البيت؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "تقرأ الشروط والأحكام ولا توافق على طول؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر مكان ترتاح فيه بالعالم؟",
+  "category": "truth",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي تندم إنك ما سويته السنة اللي طافت؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد كذبت عشان تطلع من طلعة ما تبيها؟ شنو كانت الحجة؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين الشخص اللي تتمنى ترجع علاقتك فيه مثل قبل؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي الناس يفهمونه غلط عنك؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد غرت من صديق قريب لك؟ ليش؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر انتقاد سمعته عن نفسك وكان صج؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكبر قرار خذيته بروحك بدون ما تشاور أحد؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو تقدر تغير شي واحد في شخصيتك، شنو بيكون؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد ضحكت في موقف ما يصير فيه ضحك؟ شنو صار؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي تتظاهر إنك تحبه عشان الناس بس؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين آخر شخص زعلته وما اعتذرت له؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي تخاف تخسره في حياتك؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الحلم اللي تستحي تقوله عشان لا يضحكون عليك؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد حسيت إنك غريب في مكان المفروض إنه مكانك؟ وين؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو العادة اللي تحاول تتركها من زمان وما قدرت؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو أحد قرا محادثاتك آخر أسبوع، شنو أكثر شي بيحرجك؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي يخليك تثق بأحد بسرعة؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد خبيت عن أهلك شي كبير؟ (بدون تفاصيل إذا تبي)",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أصعب شي مريت فيه وطلعت منه أقوى؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين الشخص اللي تقلده بدون ما تحس؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي تحسد الناس عليه بصراحة؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد قلت «أنا في الطريق» وأنت بعدك في الفراش؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي يقهرك في الدوام أو الدراسة؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "متى آخر مرة صحت فيها؟ وليش؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "تحس إنك تعطي الناس أكثر من اللي ياخذونه منك؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو رأيك الصريح في نفسك قبل خمس سنين؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الكلمة اللي لو أحد قالها لك تتعدل نفسيتك على طول؟",
+  "category": "truth",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكبر كذبة قلتها وما انكشفت لين اليوم؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين آخر شخص فكرت فيه قبل لا تنام؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد حبيت أحد وما قلت له؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي تخاف أحد يعرفه عنك؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو لازم تطلع شخص من حياتك اليوم، تعرف مين؟ (بدون أسماء إذا تبي)",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي سويته وتتمنى محد يدري عنه أبداً؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد فتشت جوال أحد بدون ما يدري؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر موقف حسيت فيه إنك صغير بعين نفسك؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين الشخص اللي لو اتصل عليك الحين بتترك كل شي وترد؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو رأيك الصريح في الشخص اللي يلعب معاك الحين؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد سويت حساب وهمي؟ ليش؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو آخر شي بحثت عنه في قوقل وتستحي منه؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد شلت سر عن صديق وكان ثقيل عليك؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد خنت ثقة أحد؟ شنو صار بعدها؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين الشخص اللي تحس إنه أحسن منك وهالشي يضايقك؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو القرار اللي تحس إنه غلط بس ما تبي تعترف؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد ندمت إنك عرفت شخص معين؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو تقدر ترجع بالزمن وتمسح موقف واحد، شنو بيكون؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الكلام اللي تبي تقوله لشخص من زمان وما قدرت؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "كم مرة طنشت اتصال من أهلك هالأسبوع؟ وليش؟",
+  "category": "truth",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب جملة مدح للاعب اللي قدامك بدون ما تستخدم كلمة «حلو».",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "غني مطلع أغنية خليجية تحبها بصوت عالي.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب اسمك الكامل بالمقلوب.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب آخر إيموجي استخدمته وليش استخدمته.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اوصف نفسك بثلاث إيموجيات بس.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "سو عشر قفزات في مكانك الحين.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب جملة بلهجة غير لهجتك.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قول «بينّا» بثلاث نبرات: زعلان، مستانس، وخايف.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أحلى نكتة تعرفها.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب اسم أغنية توصف يومك.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اشرب كاس ماي كامل بدون ما توقف.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب رسالة رسمية جداً تطلب فيها من اللاعب الثاني كوب شاي.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب جملة كل كلمة فيها تبدأ بحرف الميم.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "وقف على رجل وحدة لين يخلص الوقت.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب وصف لنفسك كأنك إعلان في حراج.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أطول كلمة عربية تعرفها.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "صفق عشر مرات وأنت تضحك.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أول شي يجي في بالك لما تسمع كلمة «باجر».",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب بيت شعر من تأليفك عن الأكل.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قول الحروف الأبجدية من الألف للياء بأسرع ما تقدر.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب تعليق رياضي حماسي على شي تسويه الحين.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب ثلاث أشياء تحبها في نفسك.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "ارقص رقصة صغيرة مدتها خمس ثواني.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اختر لقب للاعب الثاني واكتبه.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب جملة تخلط فيها عربي وإنجليزي مثل الشباب في المولات.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب نصيحة لنفسك يوم كان عمرك عشر سنين.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "ابتسم أكبر ابتسامة تقدر عليها وثبتها عشر ثواني.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب اسم أكلة واوصفها كأنها أعظم اختراع في التاريخ.",
+  "category": "dare",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أصدق مدح تقدر تقوله للاعب اللي قدامك.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "ارسل للاعب الثاني آخر ميم ضحكك.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "ارسل لأحد من أهلك رسالة «أحبك» بدون أي سبب.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب آخر رسالة وصلتك بالواتساب (بدون اسم المرسل).",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "غير حالتك في الواتساب لجملة يختارها اللاعب الثاني لمدة ساعة.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أول حرف من أسماء آخر ثلاث محادثات عندك.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "سجل فويس تقلد فيه مذيع أخبار يعلن إنك فزت باللعبة وارسله للاعب الثاني.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب شنو ثالث صورة في الاستديو عندك وشنو قصتها.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اتصل على صديق وقول له نكتة بدون مقدمات وسكر.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب رسالة اعتذار درامية لأكلة ما كملتها.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب شي تبي تقوله للاعب الثاني بس كنت مستحي.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "ارسل ستيكر غريب في قروب العايلة بدون أي تعليق.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اوصف اللاعب الثاني بثلاث كلمات بس.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قلد ضحكة شخص تعرفه وخل اللاعب الثاني يخمن مين.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أكثر جملة تقولها لك أمك.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "خل اللاعب الثاني يكتب لك جملة وقولها بصوت عالي بنبرة درامية.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "قيّم نفسك من عشرة في الطبخ، والرياضة، والصبر.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "سو بلانك لمدة عشرين ثانية.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب قصيدة من بيتين تمدح فيها نفسك.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "ارسل صورة لشي قدامك الحين بدون ما تختار زاوية حلوة.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب آخر شي اشتريته وكم دفعت فيه.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب شنو تبي الناس يقولون عنك لما يطري اسمك.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قول «أنا أحسن لاعب في العالم» بصوت عالي ثلاث مرات.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب سر صغير عن عاداتك في الأكل.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "غني جملة من أغنية وبدل كل كلماتها بكلمة «بينّا».",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب كيف بتعرّف نفسك لو كنت شخصية في مسلسل خليجي.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "سو صوت حيوان يختاره اللاعب الثاني.",
+  "category": "dare",
+  "level": "medium",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "ارسل لآخر شخص كلمته «تذكرتك اليوم 🙂» بدون شرح.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أكثر شي يعجبك في أسلوب اللاعب الثاني (بأدب).",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "خل اللاعب الثاني يختار إيموجي وانشره ستوري لمدة ساعة.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أصدق شي تحسه تجاه اللاعب الثاني الحين.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اتصل على صديق قديم ما كلمته من زمان وسلم عليه.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أول حرف من اسم الشخص اللي تسولف معاه أكثر شي في الليل.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "ارسل للاعب الثاني لقطة شاشة لآخر إيموجيات استخدمتها.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب رسالة لشخص زعلته من زمان، وقرر إذا بترسلها ولا لا.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "سجل فويس تمدح فيه نفسك عشرين ثانية بدون ما تضحك.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب شي عن نفسك ما قلته لأحد من قبل.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "خل اللاعب الثاني يسألك أي سؤال، وجاوبه بصوت عالي بدون تفكير.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "قيّم اللاعب الثاني كصديق من عشرة واكتب ليش.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "ارسل لأخوك أو أختك «شكراً على كل شي» وشوف ردهم.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أكثر عيب فيك تعرفه زين.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "انشر ستوري مكتوب فيها «لعبت بينّا وخسرت» حتى لو فزت.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب شي تبي تغيره في علاقتك مع أهلك.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مثل مشهد زعل درامي مدته عشر ثواني.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب أكثر لحظة حسيت فيها بالفخر بنفسك.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب سؤال تتمنى اللاعب الثاني يجاوبك عليه بصراحة.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بصوت عالي بشي سويته اليوم وما كنت فخور فيه.",
+  "category": "dare",
+  "level": "bold",
+  "answer_type": "action",
+  "time_limit": 30,
+  "accepted_answers": null
+ },
+ {
+  "content": "وين أحلى مكان سافرت له؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الهواية اللي تاخذ أغلب وقتك الفاضي؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو تخصصك أو شغلك؟ ولو رجع فيك الوقت بتختاره مرة ثانية؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكلتك المفضلة من طبخ أمك؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "أنت صباحي ولا ليلي؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو نوع الأفلام اللي تحبها؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "عندك إخوان؟ وأنت الكبير ولا الصغير؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الرياضة اللي تتابعها أو تلعبها؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو آخر كتاب أو بودكاست عجبك؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو عندك يوم إجازة بدون أي التزامات، شلون تقضيه؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "تحب الشتا ولا الصيف؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو مطعمك المفضل في ديرتك؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "بحر ولا بر؟ وليش؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أول شي تسويه بالويكند؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الأغنية اللي ما تمل منها؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "عندك حيوان أليف؟ ولا تتمنى يكون عندك؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الدولة اللي تحلم تزورها؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر لعبة لعبتها وأنت صغير؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "أصحابك شلون يوصفونك بكلمة وحدة؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الموضوع اللي تقدر تتكلم فيه ساعات بدون ما تمل؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو مشروبك المفضل لما تطلع؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "أنت من اللي يخططون للسفر ولا يمشونها على البركة؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو المهارة اللي تتمنى تتعلمها؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو البرنامج اللي كنت تتابعه وأنت صغير؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو اللهجة اللي تحبها غير لهجتك؟",
+  "category": "meet",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي يخليك تحس إنك ناجح؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين الشخص اللي أثر في حياتك أكثر شي؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو المبدأ اللي ما تتنازل عنه أبداً؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو اللي يخليك تقرب من شخص بسرعة؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أحلى ذكرى عندك من طفولتك؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو تكتب كتاب عن حياتك، شنو بيكون عنوانه؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي تبي تحققه خلال الخمس سنين الجاية؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي يرفع معنوياتك لما تكون متضايق؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أحلى نصيحة أحد عطاك إياها؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شلون تعرف إن الشخص صديق حقيقي؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي تفتخر فيه في نفسك؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لما تزعل، تتكلم ولا تسكت؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو تقدر تشتغل أي شي بدون ما تفكر في الراتب، شنو بتختار؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي تغير فيك آخر سنتين؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين أقرب واحد لك في عايلتك؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي تقدّره في أصحابك؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو اللي يخليك تحترم شخص من أول لقاء؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو العادة اليومية اللي غيرت حياتك؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي تتمنى الناس يسألونك عنه أكثر؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أحلى شي أحد سواه لك بدون مناسبة؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أول شي تلاحظه في أي شخص تقابله؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي يضحكك حتى لو كنت زعلان؟",
+  "category": "meet",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الانطباع الأول اللي أخذته عن اللاعب اللي قدامك؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي تخاف الناس يكتشفونه لما يقربون منك؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي تحتاجه من الناس وما تطلبه؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "مين الشخص اللي تتمنى تكون مثله؟ وليش؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي خسرته وعلمك أكثر شي؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي يخوفك في المستقبل؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي ما تسامح فيه أبداً؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شلون تبي الناس يتذكرونك بعد عشرين سنة؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الكلمة اللي تتمنى تسمعها أكثر من أهلك؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الموقف اللي غير نظرتك للحياة؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو اللاعب الثاني صار صديقك المقرب، شنو أول شي لازم يعرفه عنك؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الشي اللي صعب تعترف فيه حتى لنفسك؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "متى آخر مرة حسيت إنك مرتاح ومبسوط من قلب؟",
+  "category": "meet",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بأكلة تاكلها بطريقة غريبة.",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف إنك قد نمت في محاضرة أو اجتماع.",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد سجلت فويس وعدته عشر مرات قبل لا ترسله؟",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد سويت نفسك نايم عشان ما ترد على أحد؟",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بآخر شي أكلته وأنت قايل إنك على دايت.",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد ضحكت على نكتة ما فهمتها عشان لا تنحرج؟",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بمسلسل تتابعه وتستحي تقول عنه.",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد لبست نفس الملابس يومين ورا بعض وقلت محد بينتبه؟",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بكلمة كنت تنطقها غلط لين كبرت.",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد كلمت نفسك بصوت عالي في السوق؟",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بشي خبيته عن أهلك وأنت صغير وانكشف.",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد قريت رسالة وسويت نفسك ما شفتها؟",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بأغرب شي كنت تخاف منه وأنت صغير.",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد فتحت الثلاجة أكثر من خمس مرات وأنت تدري إنها فاضية؟",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بشي كنت تبي تسويه اليوم وأجلته عشان هاللعبة.",
+  "category": "confess",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بشخص سويت له بلوك وبعدين فكيته.",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد عطيت أحد هدية كانت جاية لك من قبل؟",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بأكثر مرة تأخرت فيها وألفت عذر.",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد استلفت شي وما رجعته لين اليوم؟",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بمرة سويت فيها نفسك فاهم وأنت ضايع.",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد طلعت من قروب واتساب بدون ما تقول لأحد؟",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بشي سويته عشان تلفت انتباه أحد.",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد دخلت حساب أحد وقعدت تشوف صوره القديمة ساعة؟",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بمرة غشيت فيها في اختبار أو لعبة.",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد قلت سر أحد وأنت واعده ما تقول؟",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بأكثر مرة قلت «خلاص آخر مرة» وما كانت آخر مرة.",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد زعلت من أحد وهو ما يدري لين الحين؟",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بشي تسويه بس لما تكون بروحك في البيت.",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد كتبت رسالة طويلة وحذفتها بدون ما ترسلها؟",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بأكثر شي صرفت عليه فلوس وندمت.",
+  "category": "confess",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بشخص كان يعجبك وهو ما درى.",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بأكبر مقلب سويته ومحد عرف إنه أنت.",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد كذبت على صديقك المقرب في شي مهم؟",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بموقف ظلمت فيه أحد وما اعتذرت.",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد ارتحت لما أحد طلع من حياتك؟",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بشي سويته وأنت عارف إنه غلط بس كملت.",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد شمتّ في أحد لما خسر؟",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بشي تتمنى أهلك ما يعرفونه أبداً (بشكل عام بدون تفاصيل).",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد تكلمت عن أحد من وراه وبعدين سلمت عليه عادي؟",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بقرار خذيته عشان ترضي الناس مو نفسك.",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد تمنيت تعيش حياة شخص ثاني؟ مين؟",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بأكثر شي يضايقك في اللاعب اللي قدامك (بأدب).",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "قد سويت نفسك مريض عشان تغيب؟",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بآخر مرة حسيت فيها بالوحدة وأنت بين ناس.",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اعترف بوعد وعدت فيه نفسك وما وفيت.",
+  "category": "confess",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو صرت أكلة، شنو بتكون؟ وليش؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو حيوانك الأليف يتكلم، شنو أول شي بيقوله عنك؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أغرب اسم ممكن تسمي فيه قطوة؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو جوالك له شخصية، شنو بيقول عنك؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اخترع اسم لرقصة جديدة واوصفها.",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو حياتك مسلسل رمضاني، مين بيكون الشرير فيه؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو الثلاجة تتكلم، شنو بتقول عنك آخر الليل؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أغرب أكلة ممكن تجربها لو أحد دفع لك؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو صرت مسؤول عن المدارس يوم واحد، شنو أول قرار مضحك بتسويه؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو تقدر تختار صوت لضحكتك، شنو بيكون؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو كنت إيموجي، أي واحد بتكون؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر شي مضحك سمعته من يدتك أو يدك؟",
+  "category": "fun",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أطرف موقف صار لك في عزيمة أو عرس؟",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو تقدر تغير اسم أي أكلة، شنو بتسميها؟",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اوصف آخر حلم شفته بأغرب طريقة.",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر موقف محرج صار لك قدام ناس ما تعرفهم؟",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو اللاعب الثاني كان أكلة، شنو بيكون؟",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اخترع إعلان تجاري لشي ما له أي فايدة.",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أغبى سؤال سألته في حياتك؟",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو حياتك لعبة فيديو، شنو بتكون أصعب مرحلة؟",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو الموقف اللي تضحك عليه بروحك كل ما تتذكره؟",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أغرب تعليق كتبه أحد على صورة لك؟",
+  "category": "fun",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اكتب رسالة خيالية من أمك لما تشوف غرفتك مكركبة.",
+  "category": "fun",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر صورة محرجة لك موجودة في جوال أحد ثاني؟",
+  "category": "fun",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "لو اللاعب الثاني عنده برنامج طبخ، شنو بيكون اسمه؟",
+  "category": "fun",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر لقب مضحك ناداك فيه أحد؟",
+  "category": "fun",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكبر فشيلة صارت لك في مكان عام؟",
+  "category": "fun",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "اوصف أسوأ قصة شعر سويتها في حياتك.",
+  "category": "fun",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أغرب شي قلته وأنت نايم وقالوا لك عنه؟",
+  "category": "fun",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شنو أكثر رسالة ارسلتها للشخص الغلط؟ وشنو صار؟",
+  "category": "fun",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "شي له أسنان وما يعض. شنو هو؟",
+  "category": "mind",
+  "level": "light",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "مشط",
+   "المشط"
+  ]
+ },
+ {
+  "content": "كم ناتج ٩ × ٧؟",
+  "category": "mind",
+  "level": "light",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "63",
+   "ثلاثه وستين",
+   "ثلاث وستين"
+  ]
+ },
+ {
+  "content": "شنو الشي اللي كل ما أخذت منه يكبر؟",
+  "category": "mind",
+  "level": "light",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "حفرة",
+   "الحفرة"
+  ]
+ },
+ {
+  "content": "اكتب أسماء ثلاث دول خليجية بأسرع ما تقدر.",
+  "category": "mind",
+  "level": "light",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "له عين وحدة وما يشوف. شنو هو؟",
+  "category": "mind",
+  "level": "light",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "إبرة",
+   "الإبرة"
+  ]
+ },
+ {
+  "content": "أبو محمد عنده أربع عيال: شمال، جنوب، شرق… شنو اسم الرابع؟",
+  "category": "mind",
+  "level": "medium",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "محمد"
+  ]
+ },
+ {
+  "content": "إذا كان أمس الجمعة، شنو اليوم اللي بعد باجر؟",
+  "category": "mind",
+  "level": "medium",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "الاثنين",
+   "الإثنين",
+   "اثنين"
+  ]
+ },
+ {
+  "content": "في سباق تعديت اللي في المركز الثاني. أنت في أي مركز الحين؟",
+  "category": "mind",
+  "level": "medium",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "الثاني",
+   "ثاني",
+   "2",
+   "المركز الثاني"
+  ]
+ },
+ {
+  "content": "شي ينكسر لو قلت اسمه. شنو هو؟",
+  "category": "mind",
+  "level": "medium",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "الصمت",
+   "صمت",
+   "السكوت",
+   "سكوت",
+   "الهدوء"
+  ]
+ },
+ {
+  "content": "اكتب كلمة تبدأ وتنتهي بنفس الحرف.",
+  "category": "mind",
+  "level": "medium",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ },
+ {
+  "content": "يمشي بلا رجول ويبكي بلا عيون. شنو هو؟",
+  "category": "mind",
+  "level": "medium",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "السحاب",
+   "سحاب",
+   "سحابة",
+   "الغيم",
+   "غيم",
+   "غيمة"
+  ]
+ },
+ {
+  "content": "كم مرة تقدر تطرح ٥ من ٢٥؟",
+  "category": "mind",
+  "level": "bold",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "مرة",
+   "مرة وحدة",
+   "مرة واحدة",
+   "وحدة",
+   "1"
+  ]
+ },
+ {
+  "content": "شي دايماً قدامك بس ما تقدر تشوفه. شنو هو؟",
+  "category": "mind",
+  "level": "bold",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "المستقبل",
+   "مستقبل"
+  ]
+ },
+ {
+  "content": "٣ أشخاص ياكلون ٣ تفاحات في ٣ دقايق. كم دقيقة يحتاجون ٩ أشخاص عشان ياكلون ٩ تفاحات؟",
+  "category": "mind",
+  "level": "bold",
+  "answer_type": "quiz",
+  "time_limit": 15,
+  "accepted_answers": [
+   "3",
+   "ثلاث",
+   "ثلاثة",
+   "3 دقايق",
+   "3 دقائق",
+   "ثلاث دقايق"
+  ]
+ },
+ {
+  "content": "اخترع لغز قصير واكتب جوابه.",
+  "category": "mind",
+  "level": "bold",
+  "answer_type": "text",
+  "time_limit": 20,
+  "accepted_answers": null
+ }
+]

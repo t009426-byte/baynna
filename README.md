@@ -16,6 +16,8 @@ npm run dev                  # http://localhost:5173
 **Required once:** Supabase Dashboard → Authentication → Sign In / Providers → **Allow anonymous sign-ins** → Save.
 (Players join with just a name + avatar — no email, no password, no download.)
 
+Production builds (Vercel) read the public Supabase URL + publishable key from the committed `.env.production`; anything set in Vercel → Environment Variables overrides it.
+
 Build / deploy as a static site: `npm run build` → `dist/` (Vercel `vercel.json` and Netlify `_redirects` included for SPA routes like `/r/ABC123`).
 
 ## Database (`supabase/`)

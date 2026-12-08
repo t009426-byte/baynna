@@ -259,7 +259,7 @@ function Editor({ draft, onClose, onSaved }: { draft: AdminDraft | null; onClose
           <Select value={d.answer_type} onChange={(v) => setD({ ...d, answer_type: v as Kind, time_limit: null })} options={(['text', 'action', 'quiz'] as Kind[]).map((k) => [k, TYPE_AR[k]])} />
           <label className="flex items-center gap-2 rounded-xl bg-white/5 px-3 ring-1 ring-white/10">
             <span className="text-xs text-white/55">الوقت</span>
-            <input type="number" min={5} max={120} value={d.time_limit ?? (d.answer_type === 'action' ? 30 : d.answer_type === 'quiz' ? 15 : 20)}
+            <input type="number" min={5} max={120} value={d.time_limit ?? (d.answer_type === 'quiz' ? 15 : 30)}
               onChange={(e) => setD({ ...d, time_limit: Number(e.target.value) })} className="w-full bg-transparent py-2.5 outline-none" />
             <span className="text-xs text-white/55">ث</span>
           </label>
@@ -404,7 +404,7 @@ function ImportTab() {
       toast(`انضاف ${total.inserted} سؤال ✅`, 'success')
     } catch (e) { toast(errText(e), 'error') } finally { setBusy(false) }
   }
-  const sample = 'content,category,level,answer_type,time_limit,accepted_answers\n"شنو أكثر شي يضحكك؟",fun,light,text,20,\n"شي يطير بلا جناح؟",mind,medium,quiz,15,الدخان|الريحة'
+  const sample = 'content,category,level,answer_type,time_limit,accepted_answers\n"شنو أكثر شي يضحكك؟",fun,light,text,30,\n"شي يطير بلا جناح؟",mind,medium,quiz,15,الدخان|الريحة'
 
   return (
     <section className="grid gap-4 lg:grid-cols-2">

@@ -32,6 +32,7 @@ Migration files use the same versions as the project's migration history, so the
 | `20261207182606_0004_pin_search_path.sql` | security-advisor fix |
 | `20261207184756_0005a_…` → `…184935_0005c_…` | question bank: `questions`, `game_rounds`, `pair_questions`, `admins`, `get_next_question`, `resolve_exhausted`, admin RPCs |
 | `20261207192854_0006_auto_enable_rls.sql` | event trigger `ensure_rls`: every new table in `public` gets Row Level Security turned on automatically |
+| `20261208191328_0007_text_questions_30s.sql` | written-answer questions get 30 s (dares 30 s, quick-wit 15 s) |
 | `seed.sql` | **300 Gulf-Arabic questions** — re-runnable (`on conflict (content_key) do nothing`) |
 | `config.toml` | CLI / GitHub-integration config (anonymous sign-ins on, seed enabled) |
 

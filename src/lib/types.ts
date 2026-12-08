@@ -138,7 +138,7 @@ export interface RoomState {
   room: RoomInfo
   players: PlayerState[]
   round: RoundState | null
-  history: { number: number; winner_id: string | null; category: Category; is_tiebreaker: boolean }[]
+  history: { number: number; winner_id: string | null; category: Category; is_tiebreaker: boolean; penalized?: string[] | null }[]
   results: { user_id: string; badges: string[]; outcome: 'win' | 'loss' | 'draw'; my_score: number; opp_score: number }[] | null
 }
 

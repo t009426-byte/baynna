@@ -33,6 +33,7 @@ Migration files use the same versions as the project's migration history, so the
 | `20261207184756_0005a_…` → `…184935_0005c_…` | question bank: `questions`, `game_rounds`, `pair_questions`, `admins`, `get_next_question`, `resolve_exhausted`, admin RPCs |
 | `20261207192854_0006_auto_enable_rls.sql` | event trigger `ensure_rls`: every new table in `public` gets Row Level Security turned on automatically |
 | `20261208191328_0007_text_questions_30s.sql` | written-answer questions get 30 s (dares 30 s, quick-wit 15 s) |
+| `20261208191626_0008_…` → `…191752_0010_…` | no answer or skip = −1 point (scores may go negative); badges count won rounds only; score ledger unique per player per round |
 | `seed.sql` | **300 Gulf-Arabic questions** — re-runnable (`on conflict (content_key) do nothing`) |
 | `config.toml` | CLI / GitHub-integration config (anonymous sign-ins on, seed enabled) |
 
@@ -79,6 +80,7 @@ Search (Arabic-normalised), filter by category / level / type / active, sort, bu
 - **No peeking.** The question text is released by `get_room_state` only at `starts_at` (and broadcast just before it); the opponent's answer is hidden until reveal; `questions`/`answers` tables are not readable directly (quiz answers can't be scraped).
 - **Lazy state machine.** At each deadline the clients call `tick()`; the server checks its own clock and reveals / scores / starts the next round / finishes. Idempotent and race-free.
 - **Accepted answers.** Empty / keyboard-mash / repeated-char answers are rejected (both client & server); quiz answers are auto-checked with Arabic normalisation (أ/إ/آ, ة/ه, ى/ي, tashkeel, «ال», Arabic digits); free answers can be **objected** to (3 per match) and dares need the **opponent's confirmation**.
+- **No answer = −1.** If time runs out with nothing sent, or a player presses skip, they lose a point (scores can go below zero).
 - **Ties** → up to 3 sudden-death quiz rounds, then a draw.
 - **Private rooms:** 6-char codes from a 31-symbol alphabet, max 2 players, room locks once the match starts, brute-force limit (15 failed codes / 10 min), blocked users can't join each other.
 - **Reconnect:** Realtime re-subscribe + `online`/`visibilitychange` + 2 s heartbeat re-read state; the match keeps running on the server clock while a player is offline.

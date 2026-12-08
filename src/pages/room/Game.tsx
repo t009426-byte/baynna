@@ -191,6 +191,7 @@ function Countdown({ target, number, tiebreak, state, now }: { target: number | 
   useEffect(() => () => { play('go') }, [])
 
   const winner = prev && state.players.find((p) => p.user_id === prev.winner_id)
+  const penalized = (prev?.penalized ?? []).map((id) => state.players.find((p) => p.user_id === id)).filter((p): p is PlayerState => !!p)
   return (
     <motion.div className="flex flex-1 flex-col items-center justify-center py-10" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, scale: 1.1 }}>
       {showPrev ? (
@@ -208,6 +209,11 @@ function Countdown({ target, number, tiebreak, state, now }: { target: number | 
               <div className="mt-4 text-2xl font-bold text-white/80">{t('noPoint')}</div>
             </>
           )}
+          {penalized.map((p) => (
+            <div key={p.user_id} className="mt-3 text-lg font-semibold text-rose-300">
+              {p.user_id === state.me ? t('youLostPoint') : t('lostPoint', { name: p.name })}
+            </div>
+          ))}
         </motion.div>
       ) : (
         <>
@@ -360,7 +366,7 @@ function AnswerPhase({ room, round, now, myAns, opp, oppAns }: {
           </AnimatePresence>
           <div className="mt-2 flex items-center justify-between px-1">
             <span className="text-[11px] text-white/35">{kind !== 'action' && `${text.length}/280`}</span>
-            <Button size="sm" variant="ghost" disabled={busy || timeUp} onClick={() => submit(true)}>⏭️ {t('skip')}</Button>
+            <Button size="sm" variant="ghost" disabled={busy || timeUp} onClick={() => submit(true)}>⏭️ {t('skip')} <span className="text-rose-300">−1</span></Button>
           </div>
         </div>
       )}
@@ -521,9 +527,11 @@ function AnswerCard({ p, a, kind, isWinner, mine, children }: {
       <p className={`mt-3 break-words text-lg leading-relaxed ${!a || a.skipped ? 'text-white/40 italic' : ''}`}>
         {!a ? t('noAnswer') : a.skipped ? `⏭️ ${t('skipped')}` : a.content || '✅'}
       </p>
-      {(tag || children) && (
+      {(tag || children || !a || a.skipped) && (
         <div className="mt-3 flex flex-wrap items-center justify-between gap-2">
-          {tag ? <span className={`rounded-full px-2.5 py-1 text-xs font-semibold ${tag.cls}`}>{tag.text}</span> : <span />}
+          {tag ? <span className={`rounded-full px-2.5 py-1 text-xs font-semibold ${tag.cls}`}>{tag.text}</span>
+            : !a || a.skipped ? <span className="rounded-full bg-rose-400/10 px-2.5 py-1 text-xs font-semibold text-rose-300">{t('penaltyBadge')}</span>
+            : <span />}
           {children}
         </div>
       )}

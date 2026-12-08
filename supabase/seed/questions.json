@@ -2284,7 +2284,7 @@
   "category": "mind",
   "level": "light",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "مشط",
    "المشط"
@@ -2295,7 +2295,7 @@
   "category": "mind",
   "level": "light",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "63",
    "ثلاثه وستين",
@@ -2307,7 +2307,7 @@
   "category": "mind",
   "level": "light",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "حفرة",
    "الحفرة"
@@ -2326,7 +2326,7 @@
   "category": "mind",
   "level": "light",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "إبرة",
    "الإبرة"
@@ -2337,7 +2337,7 @@
   "category": "mind",
   "level": "medium",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "محمد"
   ]
@@ -2347,7 +2347,7 @@
   "category": "mind",
   "level": "medium",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "الاثنين",
    "الإثنين",
@@ -2359,7 +2359,7 @@
   "category": "mind",
   "level": "medium",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "الثاني",
    "ثاني",
@@ -2372,7 +2372,7 @@
   "category": "mind",
   "level": "medium",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "الصمت",
    "صمت",
@@ -2394,7 +2394,7 @@
   "category": "mind",
   "level": "medium",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "السحاب",
    "سحاب",
@@ -2409,7 +2409,7 @@
   "category": "mind",
   "level": "bold",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "مرة",
    "مرة وحدة",
@@ -2423,7 +2423,7 @@
   "category": "mind",
   "level": "bold",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "المستقبل",
    "مستقبل"
@@ -2434,7 +2434,7 @@
   "category": "mind",
   "level": "bold",
   "answer_type": "quiz",
-  "time_limit": 15,
+  "time_limit": 20,
   "accepted_answers": [
    "3",
    "ثلاث",

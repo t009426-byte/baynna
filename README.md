@@ -34,6 +34,7 @@ Migration files use the same versions as the project's migration history, so the
 | `20261207192854_0006_auto_enable_rls.sql` | event trigger `ensure_rls`: every new table in `public` gets Row Level Security turned on automatically |
 | `20261208191328_0007_text_questions_30s.sql` | written-answer questions get 30 s (dares 30 s, quick-wit 15 s) |
 | `20261208191626_0008_…` → `…191752_0010_…` | no answer or skip = −1 point (scores may go negative); badges count won rounds only; score ledger unique per player per round |
+| `20261208191925_0011_quiz_questions_20s.sql` | quick-wit (quiz) questions get 20 s |
 | `seed.sql` | **300 Gulf-Arabic questions** — re-runnable (`on conflict (content_key) do nothing`) |
 | `config.toml` | CLI / GitHub-integration config (anonymous sign-ins on, seed enabled) |
 

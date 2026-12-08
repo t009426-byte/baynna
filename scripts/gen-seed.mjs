@@ -4,7 +4,7 @@ import { writeFileSync, mkdirSync } from 'node:fs'
 import { BANK, EXPECTED } from './bank_gulf.mjs'
 
 const LEVELS = ['light', 'medium', 'bold']
-const TIME = { text: 30, action: 30, quiz: 15 }
+const TIME = { text: 30, action: 30, quiz: 20 }
 
 // mirrors public.normalize_answer() + whitespace collapse (the DB's content_key)
 export function normalize(t) {
